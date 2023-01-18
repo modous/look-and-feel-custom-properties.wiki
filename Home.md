@@ -8,3 +8,8 @@ Welcome to the look-and-feel-custom-properties wiki!
 <img width="303" alt="image" src="https://user-images.githubusercontent.com/34092733/213164350-2418cca8-8b57-44cb-b995-065bd0693190.png">
 
 Ook is mijn CSS gestructureerd met comments. Zo zie je in welke gedeelte van de pagina je te werk gaat. Je kan de CSS ook makkelijker vinden omdat mijn CSS nu net als de pagina van boven naar beneden loopt.
+
+
+<b>Hieronder zie je mijn Media queries:<b>
+
+<img width="227" alt="image" src="https://user-images.githubusercontent.com/34092733/213169336-d2f7bf42-2e63-4ed7-8732-596d9c8cd593.png">
