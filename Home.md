@@ -15,3 +15,6 @@ Ook is mijn CSS gestructureerd met comments. Zo zie je in welke gedeelte van de 
 <h2><b>Hieronder zie je mijn Media queries:<b></h2>
 
 <img width="227" alt="image" src="https://user-images.githubusercontent.com/34092733/213169336-d2f7bf42-2e63-4ed7-8732-596d9c8cd593.png">
+
+
+De css kun je vinden in: https://github.com/modous/the-startup-responsive-interactieve-website/tree/main/styles
