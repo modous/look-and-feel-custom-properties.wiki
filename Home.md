@@ -2,7 +2,7 @@ Welcome to the look-and-feel-custom-properties wiki!
 
 <b>Hieronder heb ik 3 elementen een custom property gegeven:<b>
 
-<img width="415" alt="image" src="https://user-images.githubusercontent.com/34092733/213162786-96f4a771-3b7f-4f21-afc3-836e37463c55.png">
+<img width="358" alt="image" src="https://user-images.githubusercontent.com/34092733/213164262-494066e3-1f40-4079-bdd8-a643767be960.png">
 
-<img width="301" alt="image" src="https://user-images.githubusercontent.com/34092733/213163170-d420ad99-ac6f-4faf-b1f5-c0382b9ea15c.png">
 
+<img width="303" alt="image" src="https://user-images.githubusercontent.com/34092733/213164350-2418cca8-8b57-44cb-b995-065bd0693190.png">
