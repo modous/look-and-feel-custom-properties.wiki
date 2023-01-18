@@ -1,6 +1,8 @@
 Welcome to the look-and-feel-custom-properties wiki!
 
-<h2><b>Hieronder heb ik 3 elementen een custom property gegeven:<b></h2>
+<h2>Custom property</h2>
+
+Hieronder heb ik 3 elementen een custom property gegeven:
 
 <img width="358" alt="image" src="https://user-images.githubusercontent.com/34092733/213164262-494066e3-1f40-4079-bdd8-a643767be960.png">
 
@@ -12,7 +14,9 @@ Welcome to the look-and-feel-custom-properties wiki!
 Ook is mijn CSS gestructureerd met comments. Zo zie je in welke gedeelte van de pagina je te werk gaat. Je kan de CSS ook makkelijker vinden omdat mijn CSS nu net als de pagina van boven naar beneden loopt.
 
 
-<h2><b>Hieronder zie je mijn Media queries:<b></h2>
+<h2>Media queries</h2>
+
+Hieronder zie je mijn Media queries:
 
 <img width="227" alt="image" src="https://user-images.githubusercontent.com/34092733/213169336-d2f7bf42-2e63-4ed7-8732-596d9c8cd593.png">
 
